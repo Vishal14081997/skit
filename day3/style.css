@@ -1,0 +1,61 @@
+p {
+  background-color: red;
+}
+p {
+  background-color: aquamarine;
+  color: blueviolet;
+  font-weight: 700;
+  font-size: 18px;
+  padding: 10px;
+  border: 1px solid red;
+}
+.para2 {
+  background-color: black;
+  color: white;
+  border-radius: 10px;
+}
+.para2:hover {
+  background-color: red;
+  color: aqua;
+  font-weight: 100;
+  font-size: 30px;
+  border: 10px solid blue;
+}
+.container {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.box {
+  height: 50px;
+  width: 100px;
+  background-color: coral;
+  color: black;
+  border: 1px solid red;
+  border-radius: 10px;
+}
+.box:hover {
+  background-color: black;
+  color: white;
+}
+
+.container2 {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.box2 {
+  height: 50px;
+  width: 100px;
+  background-color: coral;
+  color: black;
+  border: 1px solid red;
+  border-radius: 10px;
+}
